@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Also change these three lines so search engines and link previews show your name. -->
+<title>August · innoCrafted</title>
+<meta name="description" content="August, founder of innoCrafted in India. Learning apps, knowledge APIs and market data tools.">
+<meta property="og:title" content="August · innoCrafted">
+<meta name="theme-color" content="#141210">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="amb" aria-hidden="true"><div class="lamp"></div><svg class="orb" id="orb" viewBox="-110 -110 220 220"></svg><div class="grain"></div></div>
+
+<div class="top col">
+  <a class="ib" href="#top" aria-label="Home" data-i="home"></a>
+  <div class="tr">
+    <button class="ib" id="kbtn" type="button" aria-label="Search (Command K)" data-i="search"></button>
+    <button class="ib" id="theme" type="button" aria-label="Switch light or dark" data-i="moon"></button>
+  </div>
+</div>
+
+<main class="col" id="top">
+  <header class="hero">
+    <div class="who">
+      <h1 data-f="greeting"></h1>
+      <p class="clock mono" id="clock"></p>
+    </div>
+    <div class="av" id="avatar"></div>
+  </header>
+  <p class="bio" id="bio"></p>
+  <ul class="stats" id="stats"></ul>
+  <div class="acts">
+    <a class="pill" id="mailbtn"><span data-i="mail"></span>Email me<i class="live" id="live"></i></a>
+  </div>
+  <ul class="soc" id="soc"></ul>
+
+  <section id="work">
+    <div class="sh"><h2>Selected work</h2><a class="more" id="more"></a></div>
+    <ul class="cards" id="cards"></ul>
+  </section>
+
+  <section id="experience">
+    <div class="sh"><h2>Experience</h2></div>
+    <ol class="tl" id="tl"></ol>
+  </section>
+
+  <section id="about">
+    <div class="sh"><h2>Behind the scenes</h2></div>
+    <dl class="rows" id="rows"></dl>
+    <div class="gh" id="gh" hidden>
+      <p class="lab">GitHub contributions</p>
+      <div class="ghs"><div class="ghm" id="ghm"></div><div class="ghg" id="ghg"></div></div>
+      <div class="ghf"><span id="ght"></span><span class="lg">Less <i></i><i></i><i></i><i></i><i></i> More</span></div>
+    </div>
+  </section>
+
+  <section id="writing">
+    <div class="sh"><h2>Writing</h2></div>
+    <ul class="posts" id="posts"></ul>
+  </section>
+
+  <section id="contact" class="end">
+    <h2 data-f="contactTitle"></h2>
+    <p data-f="contactText"></p>
+    <div class="acts">
+      <a class="pill" id="mail2"><span data-i="mail"></span><span id="mailtxt"></span></a>
+      <button class="ghost" type="button" id="copy"><span data-i="copy"></span>Copy email</button>
+    </div>
+  </section>
+</main>
+
+<footer class="col">
+  <p><span data-f="name"></span> · <span data-f="footer"></span> · © <span id="yr"></span></p>
+  <p class="credit">Built with <a href="https://github.com/Augustian24/lamplight">Lamplight</a>, a free portfolio template</p>
+</footer>
+
+<nav class="dock" aria-label="Sections">
+  <a href="#top" aria-label="Top" data-i="home"></a>
+  <a href="#work" aria-label="Work" data-i="folder"></a>
+  <a href="#experience" aria-label="Experience" data-i="route"></a>
+  <a href="#about" aria-label="Behind the scenes" data-i="spark"></a>
+  <a href="#contact" aria-label="Contact" data-i="mail"></a>
+</nav>
+
+<div class="pal" id="pal" role="dialog" aria-modal="true" aria-label="Search">
+  <div class="box">
+    <label for="q"><span data-i="search"></span><input id="q" autocomplete="off" spellcheck="false" placeholder="Jump to a section, project or link"></label>
+    <ul id="res" role="listbox"></ul>
+    <p class="hint mono">↑↓ to move · enter to open · esc to close</p>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
