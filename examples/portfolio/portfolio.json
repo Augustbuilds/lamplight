@@ -1,0 +1,13 @@
+{
+  "brand": "innocrafted codes",
+  "author": "August",
+  "flavour": "Lamplight",
+  "title": "Portfolio layout",
+  "prompt": {
+    "format": "Responsive portfolio website",
+    "layout": "Open with a short author introduction. Follow with selected projects, experience and contact details.",
+    "typography": "Use upright serif headings and legible sans serif body text.",
+    "colour": "Pair deep navy with cream type and a restrained amber accent. Offer a light theme.",
+    "interaction": "Make cards, contact links and section navigation usable with a keyboard. Stack the project grid on small screens."
+  }
+}

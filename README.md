@@ -1,5 +1,7 @@
 # Lamplight
 
+A design by [innocrafted codes](https://codes.innocrafted.com) · [@Augustbuilds](https://x.com/Augustbuilds).
+
 A calm, hand-crafted portfolio template. Warm light and dark themes, a serif-and-sans editorial look, project covers drawn in code, an experience timeline, a live GitHub contribution graph, a floating dock and a <kbd>⌘K</kbd> search.
 
 **No build step and no framework.** You edit one file, `config.js`, and it becomes your site.
@@ -19,6 +21,36 @@ Live example: _add your link here_
 - **Floating dock** that marks the section you're reading, and **⌘K / Ctrl K / `/` search** for sections, projects, posts and links.
 - **Fast and private.** Four small files, no tracking, no cookies. Works on phones, respects reduced motion, and can be used with a keyboard.
 - Sections you leave empty disappear on their own.
+
+## How it's made
+
+- Plain **HTML, CSS and JavaScript**: `index.html`, `style.css`, `app.js` and `config.js`. No framework, no build step.
+- `app.js` reads `config.js` and builds every section. Empty lists remove their section.
+- Project covers are drawn in code (`phone`, `graph`, `chart`, `grid`, `waves`) in your accent colour.
+- Both themes come from one set of colour tokens written with CSS `light-dark()`.
+
+## Assets and licences
+
+| Part | Source | Licence |
+|---|---|---|
+| Template code | Original | MIT |
+| Newsreader, Geist and Geist Mono fonts | Loaded from Google Fonts | SIL OFL 1.1 |
+| Contribution graph | Fetched from your public GitHub profile when the page loads | Your data |
+| Images | None, except the avatar and screenshots you add | Yours |
+
+## Controls
+
+| Input | Action |
+|---|---|
+| ⌘K, Ctrl K or `/` | Search sections, projects, posts and links |
+| Theme toggle | Light, dark or follow the system |
+| Dock | Jump to a section; it marks the one you're reading |
+| **Copy email** | Copies your address |
+
+## Use the skill
+
+[SKILL.md](SKILL.md) describes the Lamplight look for your coding assistant, and [examples/portfolio](examples/portfolio/portfolio.json) is a
+branded JSON prompt you can paste into any AI.
 
 ## Make it yours
 

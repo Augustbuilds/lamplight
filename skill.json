@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/skill.schema.json",
+  "id": "lamplight",
+  "title": "Lamplight",
+  "status": "published",
+  "group": "Web",
+  "category": "Web design",
+  "medium": "HTML, CSS and JavaScript",
+  "description": "A personal portfolio flavour with serif type, illustrated project covers and a quiet reading layout.",
+  "aspect": [
+    1600,
+    1000
+  ],
+  "cover": {
+    "example": "portfolio",
+    "focus": "50% 12%"
+  },
+  "examples": [
+    {
+      "id": "portfolio",
+      "note": "The original Lamplight portfolio layout."
+    }
+  ]
+}
