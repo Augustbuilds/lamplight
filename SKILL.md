@@ -38,7 +38,7 @@ The content column is `min(91%, 1120px)`. Sections are separated by space, not d
 
 ## Build it
 
-The template lives in its own repository: [Augustian24/lamplight](https://github.com/Augustian24/lamplight). Click *Use this template*, edit `config.js` and deploy the folder to any static host.
+The template lives in its own repository: [Augustbuilds/lamplight](https://github.com/Augustbuilds/lamplight). Click *Use this template*, edit `config.js` and deploy the folder to any static host.
 
 ## Before you ship
 

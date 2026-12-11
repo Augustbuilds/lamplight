@@ -24,7 +24,7 @@ window.SITE = {
   email: "hello@innocrafted.com",
   socials: [
     // icon: github | linkedin | x | youtube | instagram | dribbble | medium | discord | globe | mail
-    { label: "GitHub", url: "https://github.com/Augustian24", icon: "github" },
+    { label: "GitHub", url: "https://github.com/Augustbuilds", icon: "github" },
     { label: "innoCrafted", url: "https://innocrafted.com", icon: "globe" }
   ],
 
@@ -71,7 +71,7 @@ window.SITE = {
     { label: "Now", text: "Taking **iBeWonder** through final testing for iOS and Android." },
     { label: "Labs", text: "Draftmorrow, innSwitcher and Reposect: small tools that sometimes grow into products." }
   ],
-  github: "Augustian24",                    // shows your live contribution graph. "" to hide
+  github: "Augustbuilds",                    // shows your live contribution graph. "" to hide
 
   // ---------- Writing (optional) ----------
   // posts: [{ title: "How I ship a Flutter app alone", date: "2026-11-02", url: "https://..." }]
